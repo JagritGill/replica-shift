@@ -1,0 +1,1 @@
+{"size":8,"replicas":2,"before":[{"at":3,"node":"A"},{"at":7,"node":"B"}],"after":[{"at":3,"node":"B"},{"at":7,"node":"A"}]}
